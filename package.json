@@ -1,0 +1,12 @@
+{
+  "name": "online shopping-cart",
+  "version": "1.0.0",
+  "description": "Panier d'achat refactorisé avec Builder, Strategy et Observer",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "author": "urbain yaovi",
+  "license": "MIT"
+}
+
